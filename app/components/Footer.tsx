@@ -11,6 +11,7 @@ import {
   PROFESSIONAL_ADDRESS,
   PROFESSIONAL_SOCIAL_LINKS,
   LOGO_LEGACY_GROUP,
+  FEATURED_PROPERTIES_URL,
 } from "@/professionalConstants";
 
 export default function Footer() {
@@ -42,6 +43,14 @@ export default function Footer() {
             className="body-text text-[#a8a29e] hover:text-amber-400 transition-colors duration-300"
           >
             Home
+          </Link>
+          <Link
+            href={FEATURED_PROPERTIES_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="body-text text-[#a8a29e] hover:text-amber-400 transition-colors duration-300"
+          >
+            Featured Properties
           </Link>
           <Link
             href="/about"
