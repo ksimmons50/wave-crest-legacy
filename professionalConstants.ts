@@ -28,10 +28,15 @@ export const LOGO_HOLDING = "/brand/logo-holding.png";
 
 export const PROFESSIONAL_TAGLINE = "Empowering families, investors, and entrepreneurs through clarity, structure, and sustainable real estate solutions";
 
-// RentSpree ApplyLink — the public application URL from your RentSpree dashboard.
-// Applicants complete the application, credit/background check, and income
-// verification securely on RentSpree.
-export const RENTSPREE_APPLY_URL = "https://apply.link/lXBgUVc";
+// Featured Properties — links to the Wave Crest Legacy homes site so the two
+// sites are connected.
+export const FEATURED_PROPERTIES_URL = "https://homes.wavecrestlegacy.com";
+
+// Application URL — routes applicants to the application on the homes site.
+export const APPLICATION_URL = "https://homes.wavecrestlegacy.com/apply";
+
+// Kept for backwards compatibility; now points to the homes application.
+export const RENTSPREE_APPLY_URL = APPLICATION_URL;
 
 export const PROFESSIONAL_SOCIAL_LINKS = {
   facebook: '',

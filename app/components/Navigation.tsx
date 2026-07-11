@@ -8,11 +8,13 @@ import { formatPhoneNumber } from "@/app/utils/phoneUtils";
 import {
   PROFESSIONAL_PHONE,
   LOGO_LEGACY_GROUP,
-  RENTSPREE_APPLY_URL } from
+  APPLICATION_URL,
+  FEATURED_PROPERTIES_URL } from
 "@/professionalConstants";
 
 const NAV_LINKS = [
 { label: "Home", href: "/" },
+{ label: "Featured Properties", href: FEATURED_PROPERTIES_URL, external: true },
 { label: "Acquisitions", href: "/acquisitions" },
 { label: "Holding", href: "/holding" },
 { label: "About", href: "/about" },
@@ -51,6 +53,7 @@ export default function Navigation() {
             <Link
               key={link.label}
               href={link.href}
+              {...(link.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
               className="group relative text-[11px] font-light text-background/70 hover:text-background transition-colors duration-300 uppercase tracking-[0.2em] py-2">
               
                 {link.label}
@@ -71,7 +74,7 @@ export default function Navigation() {
               </a>
             }
             <a
-              href={RENTSPREE_APPLY_URL}
+              href={APPLICATION_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.15em] text-[#1f3a6b] bg-gradient-to-r from-amber-500 to-amber-600 hover:shadow-lg hover:shadow-amber-500/30 px-5 py-2.5 transition-all duration-300">
@@ -120,6 +123,7 @@ export default function Navigation() {
               <Link
                 key={link.label}
                 href={link.href}
+                {...(link.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                 className="block py-3 text-sm font-light text-background/70 hover:text-primary uppercase tracking-[0.15em] text-center transition-colors duration-300"
                 onClick={() => setMobileMenuOpen(false)}
                 style={{ animationDelay: `${index * 50}ms` }}
@@ -139,7 +143,7 @@ export default function Navigation() {
             </a>
           )}
           <a
-            href={RENTSPREE_APPLY_URL}
+            href={APPLICATION_URL}
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => setMobileMenuOpen(false)}
