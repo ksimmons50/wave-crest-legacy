@@ -220,6 +220,84 @@ export default function HoldingPage() {
         </div>
       </section>
 
+      {/* SECTION 4.5 — CONVENTIONAL FINANCING */}
+      <section
+        data-section="4"
+        className="animate-section py-32 px-6 bg-gradient-to-b from-[#2E5090] to-[#3B6BB5]"
+        style={{
+          opacity: visibleSections.includes(4) ? 1 : 0,
+          transform: visibleSections.includes(4) ? "translateY(0)" : "translateY(40px)",
+          transition: "opacity 1s ease-out, transform 1s ease-out",
+        }}
+      >
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <p className="body-text text-sm uppercase tracking-[0.2em] text-amber-400 font-semibold mb-4">
+              Prefer a Traditional Loan?
+            </p>
+            <h2 className="hero-title text-5xl md:text-6xl font-black text-[#f5f5f0] mb-6">
+              Conventional Financing Welcome
+            </h2>
+            <p className="body-text text-xl text-[#f5f5f0]/80 max-w-3xl mx-auto leading-relaxed">
+              Owner financing is our specialty, but it isn&apos;t your only option. If you&apos;re working with a bank, credit union, or mortgage lender, we&apos;re glad to work with you and your financing team to close the deal.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-12">
+            {[
+              {
+                icon: Home,
+                title: "Buy With Your Own Lender",
+                description: "Bring your pre‑approval and we'll coordinate directly with your lender through closing.",
+              },
+              {
+                icon: Shield,
+                title: "Clear, Cooperative Process",
+                description: "Appraisals, inspections, and title work handled transparently with your financing team.",
+              },
+              {
+                icon: TrendingUp,
+                title: "Flexible Paths to Ownership",
+                description: "Whether owner‑finance or conventional, we help you find the structure that fits your goals.",
+              },
+            ].map((item, index) => {
+              const Icon = item.icon;
+              const isVisible = visibleSections.includes(4);
+              const delay = index * 150;
+
+              return (
+                <div
+                  key={index}
+                  className="bg-gradient-to-br from-[#3B6BB5] to-[#254680] p-10 border border-amber-500/20 hover:border-amber-500/40 transition-all duration-500 hover:shadow-xl hover:shadow-amber-500/10"
+                  style={{
+                    opacity: isVisible ? 1 : 0,
+                    transform: isVisible ? "translateY(0)" : "translateY(30px)",
+                    transition: `opacity 0.8s ease-out ${delay}ms, transform 0.8s ease-out ${delay}ms`,
+                  }}
+                >
+                  <Icon className="w-14 h-14 text-amber-400 mb-6" strokeWidth={1.5} />
+                  <h3 className="hero-title text-2xl font-bold text-[#f5f5f0] mb-4">
+                    {item.title}
+                  </h3>
+                  <p className="body-text text-[#a8a29e] leading-relaxed text-lg">
+                    {item.description}
+                  </p>
+                </div>
+              );
+            })}
+          </div>
+
+          <div className="text-center mt-16">
+            <Link
+              href="/lets-connect"
+              className="inline-flex items-center justify-center gap-2 px-12 py-5 border border-amber-500/50 text-[#f5f5f0] body-text font-bold text-lg hover:bg-white/5 transition-all duration-300"
+            >
+              Talk to Us About Conventional Financing
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* SECTION 5 — RESIDENT EXPERIENCE */}
       <section
         data-section="3"
